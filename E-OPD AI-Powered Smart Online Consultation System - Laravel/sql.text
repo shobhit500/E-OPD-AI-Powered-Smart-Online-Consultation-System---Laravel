@@ -1,0 +1,2 @@
+INSERT INTO `users` (`id`, `name`, `email`, `email_verified_at`, `password`, `remember_token`, `created_at`, `updated_at`) VALUES
+(1, 'Admin', 'admin@gmail.com', NULL, '$2y$12$nyZGmW9vNRTy7lJzmA5DD.IFvy8B/jcJB9F1tX9HG0A8NgZvCxu2C', NULL, '2025-07-24 02:52:43', '2025-07-24 02:52:43');
